@@ -1,0 +1,2 @@
+# FAMS
+finance management system
